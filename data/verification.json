@@ -1,1 +1,19 @@
-{}
+{
+  "2130707248989307321": {
+    "status": "found",
+    "creator": "bfl_ai",
+    "text": "Introducing FLUX 3.1 Video: the world’s top-ranked and fastest model for high-quality reference-to-video generation.\n\nTrained to preserve the details of your characters and products.\n\nBoth the Quality and Fast models debut at #1 and #2 on @Intelligence_ai (creators of DesignArena) for Multi-Image to Video and Multimodal to Video.\n\nLicense the weights and customize to your data, IP, products.\n\n50% off for the next two weeks.\n\nLink to try it free below (in our new studio!)",
+    "videos": [
+      {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2130703069809958912/img/nwW9AYGFpyoHSDoD.jpg",
+        "url": "https://video.twimg.com/amplify_video/2130703069809958912/vid/avc1/1280x720/6TaEmFOCPSds0RBS.mp4?tag=29",
+        "duration": 58.266,
+        "width": 1280,
+        "height": 720
+      }
+    ],
+    "language": "en",
+    "prompt": "",
+    "likes": 1647
+  }
+}
