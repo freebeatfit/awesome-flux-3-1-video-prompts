@@ -275,7 +275,7 @@ class SyncTests(unittest.TestCase):
         for expected in (
             "| **Length** | 5–20 seconds in whole seconds, or auto |",
             "| **Output** | MP4 at 24 fps with synchronized sound |",
-            "| **Resolution** | 720p · 1080p · 1440p · 4K (upscaled above 720p) |",
+            "| **Resolution** | 720p · 1080p · 1440p · 4K |",
             "| **Aspect ratio** | 21:9 · 2:1 · 16:9 · 4:3 · 1:1 · 3:4 · 9:16 · 9:21 · auto |",
             "| **Mode** | `quality` (default) or `fast` |",
         ):

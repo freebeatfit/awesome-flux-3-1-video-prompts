@@ -64,7 +64,7 @@ LABELS = {
         (
             ("Length", "5–20 seconds in whole seconds, or auto"),
             ("Output", "MP4 at 24 fps with synchronized sound"),
-            ("Resolution", f"{RESOLUTIONS} (upscaled above 720p)"),
+            ("Resolution", RESOLUTIONS),
             ("Aspect ratio", f"{RATIOS}"),
             ("Mode", "`quality` (default) or `fast`"),
         ),
@@ -91,7 +91,7 @@ LABELS = {
         (
             ("Duração", "5 a 20 segundos inteiros, ou auto"),
             ("Saída", "MP4 a 24 fps com som sincronizado"),
-            ("Resolução", f"{RESOLUTIONS} (ampliada acima de 720p)"),
+            ("Resolução", RESOLUTIONS),
             ("Proporção", f"{RATIOS}"),
             ("Modo", "`quality` (padrão) ou `fast`"),
         ),
@@ -118,7 +118,7 @@ LABELS = {
         (
             ("Duración", "De 5 a 20 segundos enteros, o auto"),
             ("Salida", "MP4 a 24 fps con sonido sincronizado"),
-            ("Resolución", f"{RESOLUTIONS} (reescalado por encima de 720p)"),
+            ("Resolución", RESOLUTIONS),
             ("Relación de aspecto", f"{RATIOS}"),
             ("Modo", "`quality` (predeterminado) o `fast`"),
         ),
@@ -143,7 +143,7 @@ LABELS = {
         (
             ("長さ", "5〜20 秒の整数、または auto"),
             ("出力", "同期音声付き MP4、24 fps"),
-            ("解像度", f"{RESOLUTIONS}（720p を超える場合はアップスケール）"),
+            ("解像度", RESOLUTIONS),
             ("アスペクト比", f"{RATIOS}"),
             ("モード", "`quality`（既定）または `fast`"),
         ),
@@ -168,7 +168,7 @@ LABELS = {
         (
             ("길이", "정수 초 단위로 5~20초 또는 auto"),
             ("출력", "동기화된 사운드를 포함한 24 fps MP4"),
-            ("해상도", f"{RESOLUTIONS} (720p 초과 시 업스케일)"),
+            ("해상도", RESOLUTIONS),
             ("화면 비율", f"{RATIOS}"),
             ("모드", "`quality`(기본값) 또는 `fast`"),
         ),
@@ -195,7 +195,7 @@ LABELS = {
         (
             ("Dauer", "5 bis 20 ganze Sekunden oder auto"),
             ("Ausgabe", "MP4 mit 24 fps und synchronisiertem Ton"),
-            ("Auflösung", f"{RESOLUTIONS} (über 720p hochskaliert)"),
+            ("Auflösung", RESOLUTIONS),
             ("Seitenverhältnis", f"{RATIOS}"),
             ("Modus", "`quality` (Standard) oder `fast`"),
         ),
@@ -222,7 +222,7 @@ LABELS = {
         (
             ("Durée", "De 5 à 20 secondes entières, ou auto"),
             ("Sortie", "MP4 à 24 fps avec son synchronisé"),
-            ("Résolution", f"{RESOLUTIONS} (mise à l’échelle au-delà de 720p)"),
+            ("Résolution", RESOLUTIONS),
             ("Format", f"{RATIOS}"),
             ("Mode", "`quality` (par défaut) ou `fast`"),
         ),
@@ -247,7 +247,7 @@ LABELS = {
         (
             ("时长", "5–20 秒，按整秒指定，也可选择 auto"),
             ("输出", "带同步声音的 24 fps MP4"),
-            ("分辨率", f"{RESOLUTIONS}（高于 720p 的档位通过放大获得）"),
+            ("分辨率", RESOLUTIONS),
             ("画面比例", f"{RATIOS}"),
             ("模式", "`quality`（默认）或 `fast`"),
         ),

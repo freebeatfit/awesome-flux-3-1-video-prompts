@@ -14,7 +14,7 @@ Galería hermana · [FLUX 3.1 Image](https://github.com/freebeatfit/awesome-flux
 | --- | --- |
 | **Duración** | De 5 a 20 segundos enteros, o auto |
 | **Salida** | MP4 a 24 fps con sonido sincronizado |
-| **Resolución** | 720p · 1080p · 1440p · 4K (reescalado por encima de 720p) |
+| **Resolución** | 720p · 1080p · 1440p · 4K |
 | **Relación de aspecto** | 21:9 · 2:1 · 16:9 · 4:3 · 1:1 · 3:4 · 9:16 · 9:21 · auto |
 | **Modo** | `quality` (predeterminado) o `fast` |
 
