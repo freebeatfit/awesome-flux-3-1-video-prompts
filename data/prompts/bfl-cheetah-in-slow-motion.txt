@@ -1,0 +1,1 @@
+use the image as the first frame of the video. A slowmotion video of the cheetah walking to the right, looking at the camera
