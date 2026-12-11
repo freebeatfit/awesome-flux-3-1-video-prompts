@@ -131,11 +131,11 @@ The model slowly turns under the light, making the sequins on her dress shimmer 
 <a id="fb-product-hero"></a>
 ### Headphones on a cyan-lit turntable
 
-<a href="https://freebeat.ai/images/model-launch/flux-3-1-video/examples/product-hero.mp4"><img src="../previews/fb-product-hero.jpg" width="260" alt="Headphones on a cyan-lit turntable" title="Headphones on a cyan-lit turntable"></a>
+<a href="https://static.freebeat.ai/model-launch/flux-3-1-video/examples/product-hero-1796985562869.mp4"><img src="../previews/fb-product-hero.jpg" width="260" alt="Headphones on a cyan-lit turntable" title="Headphones on a cyan-lit turntable"></a>
 
-Freebeat · [Watch video](https://freebeat.ai/images/model-launch/flux-3-1-video/examples/product-hero.mp4) · **[Try on Freebeat →](https://freebeat.ai/flux-3-1-ai-video-generator)**
+Freebeat · [Watch video](https://static.freebeat.ai/model-launch/flux-3-1-video/examples/product-hero-1796985562869.mp4) · **[Try on Freebeat →](https://freebeat.ai/flux-3-1-ai-video-generator)**
 
-*Rendered with Flux 3 on Freebeat; FLUX 3.1 Video coming soon*
+*Rendered with FLUX 3.1 Video on Freebeat*
 
 <details>
 <summary>Prompt</summary>

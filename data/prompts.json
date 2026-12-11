@@ -1829,10 +1829,10 @@
     "creator": "Freebeat",
     "post_url": "https://freebeat.ai/flux-3-1-ai-video-generator",
     "thumbnail": "previews/fb-product-hero.jpg",
-    "video_url": "https://freebeat.ai/images/model-launch/flux-3-1-video/examples/product-hero.mp4",
+    "video_url": "https://static.freebeat.ai/model-launch/flux-3-1-video/examples/product-hero-1796985562869.mp4",
     "date_added": "2026-12-10",
     "likes": 0,
-    "credit_note": "Rendered with Flux 3 on Freebeat; FLUX 3.1 Video coming soon"
+    "credit_note": "Rendered with FLUX 3.1 Video on Freebeat"
   },
   {
     "id": "fb-two-shot-dialogue",
@@ -1863,10 +1863,10 @@
     "creator": "Freebeat",
     "post_url": "https://freebeat.ai/flux-3-1-ai-video-generator",
     "thumbnail": "previews/fb-music-performance.jpg",
-    "video_url": "https://freebeat.ai/images/model-launch/flux-3-1-video/examples/music-performance.mp4",
+    "video_url": "https://static.freebeat.ai/model-launch/flux-3-1-video/examples/music-performance-1796985573817.mp4",
     "date_added": "2026-12-10",
     "likes": 0,
-    "credit_note": "Rendered with Flux 3 on Freebeat; FLUX 3.1 Video coming soon"
+    "credit_note": "Rendered with FLUX 3.1 Video on Freebeat"
   },
   {
     "id": "fb-dance-crew",
@@ -1880,10 +1880,10 @@
     "creator": "Freebeat",
     "post_url": "https://freebeat.ai/flux-3-1-ai-video-generator",
     "thumbnail": "previews/fb-dance-crew.jpg",
-    "video_url": "https://freebeat.ai/images/model-launch/flux-3-1-video/examples/dance-crew.mp4",
+    "video_url": "https://static.freebeat.ai/model-launch/flux-3-1-video/examples/dance-crew-1796985579353.mp4",
     "date_added": "2026-12-10",
     "likes": 0,
-    "credit_note": "Rendered with Flux 3 on Freebeat; FLUX 3.1 Video coming soon"
+    "credit_note": "Rendered with FLUX 3.1 Video on Freebeat"
   },
   {
     "id": "fb-anime-chase",
@@ -1897,9 +1897,9 @@
     "creator": "Freebeat",
     "post_url": "https://freebeat.ai/flux-3-1-ai-video-generator",
     "thumbnail": "previews/fb-anime-chase.jpg",
-    "video_url": "https://freebeat.ai/images/model-launch/flux-3-1-video/examples/anime-chase.mp4",
+    "video_url": "https://static.freebeat.ai/model-launch/flux-3-1-video/examples/anime-chase-1796985568181.mp4",
     "date_added": "2026-12-10",
     "likes": 0,
-    "credit_note": "Rendered with Flux 3 on Freebeat; FLUX 3.1 Video coming soon"
+    "credit_note": "Rendered with FLUX 3.1 Video on Freebeat"
   }
 ]

@@ -257,11 +257,11 @@ A street musician plays a saxophone under a bridge at night as rain falls behind
 <a id="fb-dance-crew"></a>
 ### Dance crew performs in sync
 
-<a href="https://freebeat.ai/images/model-launch/flux-3-1-video/examples/dance-crew.mp4"><img src="previews/fb-dance-crew.jpg" width="260" alt="Dance crew performs in sync" title="Dance crew performs in sync"></a>
+<a href="https://static.freebeat.ai/model-launch/flux-3-1-video/examples/dance-crew-1796985579353.mp4"><img src="previews/fb-dance-crew.jpg" width="260" alt="Dance crew performs in sync" title="Dance crew performs in sync"></a>
 
-Freebeat · [動画を見る](https://freebeat.ai/images/model-launch/flux-3-1-video/examples/dance-crew.mp4) · **[Freebeat で試す →](https://freebeat.ai/flux-3-1-ai-video-generator)**
+Freebeat · [動画を見る](https://static.freebeat.ai/model-launch/flux-3-1-video/examples/dance-crew-1796985579353.mp4) · **[Freebeat で試す →](https://freebeat.ai/flux-3-1-ai-video-generator)**
 
-*Rendered with Flux 3 on Freebeat; FLUX 3.1 Video coming soon*
+*Rendered with FLUX 3.1 Video on Freebeat*
 
 <details>
 <summary>プロンプト</summary>
@@ -275,11 +275,11 @@ Three dancers in matching black tracksuits with neon-green stripes perform a sha
 <a id="fb-music-performance"></a>
 ### A singer performs on a rooftop at blue hour
 
-<a href="https://freebeat.ai/images/model-launch/flux-3-1-video/examples/music-performance.mp4"><img src="previews/fb-music-performance.jpg" width="260" alt="A singer performs on a rooftop at blue hour" title="A singer performs on a rooftop at blue hour"></a>
+<a href="https://static.freebeat.ai/model-launch/flux-3-1-video/examples/music-performance-1796985573817.mp4"><img src="previews/fb-music-performance.jpg" width="260" alt="A singer performs on a rooftop at blue hour" title="A singer performs on a rooftop at blue hour"></a>
 
-Freebeat · [動画を見る](https://freebeat.ai/images/model-launch/flux-3-1-video/examples/music-performance.mp4) · **[Freebeat で試す →](https://freebeat.ai/flux-3-1-ai-video-generator)**
+Freebeat · [動画を見る](https://static.freebeat.ai/model-launch/flux-3-1-video/examples/music-performance-1796985573817.mp4) · **[Freebeat で試す →](https://freebeat.ai/flux-3-1-ai-video-generator)**
 
-*Rendered with Flux 3 on Freebeat; FLUX 3.1 Video coming soon*
+*Rendered with FLUX 3.1 Video on Freebeat*
 
 <details>
 <summary>プロンプト</summary>
@@ -732,11 +732,11 @@ Image 1 is the wooden fox traveler. Image 2 is the miniature cardboard-and-felt 
 <a id="fb-anime-chase"></a>
 ### Anime chase through a neon night market
 
-<a href="https://freebeat.ai/images/model-launch/flux-3-1-video/examples/anime-chase.mp4"><img src="previews/fb-anime-chase.jpg" width="260" alt="Anime chase through a neon night market" title="Anime chase through a neon night market"></a>
+<a href="https://static.freebeat.ai/model-launch/flux-3-1-video/examples/anime-chase-1796985568181.mp4"><img src="previews/fb-anime-chase.jpg" width="260" alt="Anime chase through a neon night market" title="Anime chase through a neon night market"></a>
 
-Freebeat · [動画を見る](https://freebeat.ai/images/model-launch/flux-3-1-video/examples/anime-chase.mp4) · **[Freebeat で試す →](https://freebeat.ai/flux-3-1-ai-video-generator)**
+Freebeat · [動画を見る](https://static.freebeat.ai/model-launch/flux-3-1-video/examples/anime-chase-1796985568181.mp4) · **[Freebeat で試す →](https://freebeat.ai/flux-3-1-ai-video-generator)**
 
-*Rendered with Flux 3 on Freebeat; FLUX 3.1 Video coming soon*
+*Rendered with FLUX 3.1 Video on Freebeat*
 
 <details>
 <summary>プロンプト</summary>
@@ -879,11 +879,11 @@ The model slowly turns under the light, making the sequins on her dress shimmer 
 <a id="fb-product-hero"></a>
 ### Headphones on a cyan-lit turntable
 
-<a href="https://freebeat.ai/images/model-launch/flux-3-1-video/examples/product-hero.mp4"><img src="previews/fb-product-hero.jpg" width="260" alt="Headphones on a cyan-lit turntable" title="Headphones on a cyan-lit turntable"></a>
+<a href="https://static.freebeat.ai/model-launch/flux-3-1-video/examples/product-hero-1796985562869.mp4"><img src="previews/fb-product-hero.jpg" width="260" alt="Headphones on a cyan-lit turntable" title="Headphones on a cyan-lit turntable"></a>
 
-Freebeat · [動画を見る](https://freebeat.ai/images/model-launch/flux-3-1-video/examples/product-hero.mp4) · **[Freebeat で試す →](https://freebeat.ai/flux-3-1-ai-video-generator)**
+Freebeat · [動画を見る](https://static.freebeat.ai/model-launch/flux-3-1-video/examples/product-hero-1796985562869.mp4) · **[Freebeat で試す →](https://freebeat.ai/flux-3-1-ai-video-generator)**
 
-*Rendered with Flux 3 on Freebeat; FLUX 3.1 Video coming soon*
+*Rendered with FLUX 3.1 Video on Freebeat*
 
 <details>
 <summary>プロンプト</summary>

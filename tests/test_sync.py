@@ -12,6 +12,7 @@ from scripts import build_readme, sync
 PROMPT = "Create a 10-second wide shot of a singer walking into a pool of blue stage light as the first chorus begins."
 THUMBNAIL = "https://pbs.twimg.com/ext_tw_video_thumb/42/img/preview.jpg"
 JPEG_BYTES = b"\xff\xd8\xff\xe0\x00\x10JFIF\x00\x01\x01\x00\x00\x01\x00\x01\x00\x00\xff\xd9"
+FREEBEAT_STAND_IN_NOTE = "Rendered with Flux 3 on Freebeat; FLUX 3.1 Video coming soon"
 
 
 def candidate(post_id="42", title="Singer in Blue Light"):
@@ -38,12 +39,10 @@ class SyncTests(unittest.TestCase):
         self.output = io.StringIO()
         self.enterContext(contextlib.redirect_stdout(self.output))
 
-    def run_sync(self, *sources, films_dir=None, sister_url=None):
-        missing_films = films_dir or (self.root / "no-films")
+    def run_sync(self, *sources, sister_url=None):
         return sync.sync(
             self.root,
             [(url, source_rows) for url in sources],
-            films_dir=missing_films,
             sister_url=sister_url,
         )
 
@@ -197,40 +196,72 @@ class SyncTests(unittest.TestCase):
         self.assertEqual(sync.prompt_mode([], PROMPT), "t2v")
 
     def test_freebeat_film_ingestion_runs_when_present_and_skips_when_absent(self):
-        entries, count = sync.ingest_freebeat_films([], root=self.root, films_dir=self.root / "missing")
+        entries, count = sync.ingest_freebeat_films([], root=self.root)
         self.assertEqual((entries, count), ([], 0))
 
-        films_dir = self.root / "films"
-        (films_dir / "web").mkdir(parents=True)
-        (films_dir / "scripts").mkdir()
-        (films_dir / "web/two-shot-dialogue.jpg").write_bytes(JPEG_BYTES)
-        tasks = {
-            "modelId": 160, "model": "flux-3",
-            "runs": [{"id": "two-shot-dialogue", "take": 1, "status": 100, "duration": 8,
-                      "aspectRatio": "16:9", "prompt": PROMPT}],
+        manifest = {
+            "fb-two-shot-dialogue": {
+                "title": "Driver and passenger talk in a rain-soaked taxi",
+                "category": "dialogue-comedy",
+                "duration": 8,
+                "aspect_ratio": "16:9",
+                "prompt": PROMPT,
+                "preview_source": "films/two-shot-dialogue.jpg",
+                "video_url": "https://example.com/two-shot-dialogue.mp4",
+                "credit_note": FREEBEAT_STAND_IN_NOTE,
+            },
         }
-        (films_dir / "scripts/tasks.json").write_text(json.dumps(tasks), encoding="utf-8")
-        pending, count = sync.ingest_freebeat_films([], root=self.root, films_dir=films_dir)
+        sync.write_if_changed(self.root / "data/freebeat-films.json", sync.json_bytes(manifest))
+        pending, count = sync.ingest_freebeat_films([], root=self.root)
         self.assertEqual((pending, count), ([], 0))
-        (films_dir / "web/two-shot-dialogue.mp4").write_bytes(b"video")
-        entries, count = sync.ingest_freebeat_films([], root=self.root, films_dir=films_dir, added="2026-12-10")
+        sync.write_if_changed(self.root / "films/two-shot-dialogue.jpg", JPEG_BYTES)
+        entries, count = sync.ingest_freebeat_films([], root=self.root, added="2026-12-10")
         self.assertEqual(count, 1)
         self.assertEqual(entries[0]["id"], "fb-two-shot-dialogue")
         self.assertEqual(entries[0]["category"], "dialogue-comedy")
         self.assertEqual(entries[0]["duration"], 8)
         self.assertEqual(entries[0]["aspect_ratio"], "16:9")
-        self.assertTrue((self.root / "previews/fb-two-shot-dialogue.jpg").exists())
+        self.assertEqual((self.root / "previews/fb-two-shot-dialogue.jpg").read_bytes(), JPEG_BYTES)
+
+    @patch.object(sync, "compact_jpeg_bytes", return_value=JPEG_BYTES)
+    @patch.object(sync, "read_json", return_value=[])
+    def test_freebeat_current_film_and_stand_in_keep_their_own_urls_and_credits(self, read, preview):
+        manifest = sync.read_local(sync.ROOT / "data/freebeat-films.json", {})
+        product = manifest["fb-product-hero"]
+        dialogue = manifest["fb-two-shot-dialogue"]
+        product["preview_source"] = "films/product-hero.mp4"
+        sync.write_if_changed(self.root / product["preview_source"], b"video")
+        sync.write_if_changed(self.root / dialogue["preview_source"], JPEG_BYTES)
+        sync.write_if_changed(self.root / "data/freebeat-films.json", sync.json_bytes({
+            "fb-product-hero": product,
+            "fb-two-shot-dialogue": dialogue,
+        }))
+
+        self.assertEqual(self.run_sync("working-url"), 0)
+
+        current, stand_in = self.entries()
+        self.assertEqual(current["credit_note"], "Rendered with FLUX 3.1 Video on Freebeat")
+        self.assertEqual(
+            current["video_url"],
+            "https://static.freebeat.ai/model-launch/flux-3-1-video/examples/product-hero-1796985562869.mp4",
+        )
+        self.assertEqual(stand_in["credit_note"], FREEBEAT_STAND_IN_NOTE)
+        self.assertEqual(
+            stand_in["video_url"],
+            "https://freebeat.ai/images/model-launch/flux-3-1-video/examples/two-shot-dialogue.mp4",
+        )
+        preview.assert_any_call(self.root / "films/product-hero.mp4")
 
     def test_every_readme_links_to_freebeat_video_and_sister_repo(self):
         _, entry = sync.choose_entry("42", [candidate()], verified(), {}, "2026-12-10")
-        entry["credit_note"] = sync.FLUX_3_STAND_IN
+        entry["credit_note"] = FREEBEAT_STAND_IN_NOTE
         for path, readme in build_readme.render_all([entry]).items():
             if not path.name.startswith("README"):
                 continue
             with self.subTest(path=path):
                 self.assertEqual(readme.count(sync.FREEBEAT_PAGE_URL), 2)
                 self.assertIn(entry["video_url"], readme)
-                self.assertIn(sync.FLUX_3_STAND_IN, readme)
+                self.assertIn(FREEBEAT_STAND_IN_NOTE, readme)
                 self.assertIn("https://github.com/freebeatfit/awesome-flux-3-1-prompts", readme)
 
     def test_long_readmes_link_to_full_prompt(self):

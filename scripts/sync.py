@@ -20,12 +20,7 @@ ROOT = Path(__file__).resolve().parents[1]
 RAW = "https://raw.githubusercontent.com/"
 FX = "https://api.fxtwitter.com/status/"
 SISTER_PROMPTS_URL = RAW + "freebeatfit/awesome-flux-3-1-prompts/HEAD/data/prompts.json"
-DEFAULT_FREEBEAT_FILMS_DIR = Path(
-    "/Users/bruce/Bruce Coding/feedback-cli + cro/cro/benchmark/flux-3-1-video-20261210/films"
-)
 FREEBEAT_PAGE_URL = "https://freebeat.ai/flux-3-1-ai-video-generator"
-FREEBEAT_VIDEO_BASE = "https://freebeat.ai/images/model-launch/flux-3-1-video/examples"
-FLUX_3_STAND_IN = "Rendered with Flux 3 on Freebeat; FLUX 3.1 Video coming soon"
 DEFAULT_FLUX_TERMS = (
     "FLUX 3.1 Video",
     "Flux 3.1 Video",
@@ -94,15 +89,6 @@ RATIOS = {
     (21, 9): "21:9", (2, 1): "2:1", (16, 9): "16:9", (4, 3): "4:3",
     (1, 1): "1:1", (3, 4): "3:4", (9, 16): "9:16", (9, 21): "9:21",
 }
-
-FREEBEAT_FILMS = {
-    "product-hero": ("Headphones on a cyan-lit turntable", "ads-fashion"),
-    "two-shot-dialogue": ("Driver and passenger talk in a rain-soaked taxi", "dialogue-comedy"),
-    "music-performance": ("A singer performs on a rooftop at blue hour", "music-videos"),
-    "dance-crew": ("Dance crew performs in sync", "music-videos"),
-    "anime-chase": ("Anime chase through a neon night market", "animation"),
-}
-
 
 @dataclass(frozen=True)
 class Candidate:
@@ -455,45 +441,35 @@ def compact_jpeg_bytes(source_path):
     return None
 
 
-def ingest_freebeat_films(entries, root=ROOT, films_dir=DEFAULT_FREEBEAT_FILMS_DIR, added=None):
-    films_path = Path(films_dir)
-    tasks = read_local(films_path / "scripts/tasks.json", {})
-    if tasks.get("model") != "flux-3" or tasks.get("modelId") != 160:
-        return entries, 0
-    web_dir = films_path / "web"
+def ingest_freebeat_films(entries, root=ROOT, added=None):
+    films = read_local(root / "data/freebeat-films.json", {})
     added = added or datetime.now(timezone.utc).date().isoformat()
     by_id = {entry["id"]: index for index, entry in enumerate(entries)}
     updated = list(entries)
     ingested = 0
-    for row in tasks.get("runs", ()):
-        film_key = row["id"]
-        if film_key not in FREEBEAT_FILMS or row.get("take") != 1 or row.get("status") != 100:
+    for fb_id, film in films.items():
+        preview_source = root / film["preview_source"]
+        if not full_prompt(film["prompt"]) or not preview_source.is_file() or not preview_source.stat().st_size:
             continue
-        title, category = FREEBEAT_FILMS[film_key]
-        fb_id = f"fb-{film_key}"
-        poster = web_dir / f"{film_key}.jpg"
-        video = web_dir / f"{film_key}.mp4"
-        if not full_prompt(row.get("prompt")) or not poster.is_file() or not video.is_file() or not video.stat().st_size:
-            continue
-        if not (preview_bytes := compact_jpeg_bytes(poster)):
+        if not (preview_bytes := compact_jpeg_bytes(preview_source)):
             continue
         write_if_changed(root / "previews" / f"{fb_id}.jpg", preview_bytes)
         entry = {
             "id": fb_id,
-            "title": title,
-            "category": category,
+            "title": film["title"],
+            "category": film["category"],
             "mode": "t2v",
-            "duration": row["duration"],
-            "aspect_ratio": row["aspectRatio"],
+            "duration": film["duration"],
+            "aspect_ratio": film["aspect_ratio"],
             "language": "en",
-            "prompt": row["prompt"],
+            "prompt": film["prompt"],
             "creator": "Freebeat",
             "post_url": FREEBEAT_PAGE_URL,
             "thumbnail": f"previews/{fb_id}.jpg",
-            "video_url": f"{FREEBEAT_VIDEO_BASE}/{film_key}.mp4",
+            "video_url": film["video_url"],
             "date_added": added,
             "likes": 0,
-            "credit_note": FLUX_3_STAND_IN,
+            "credit_note": film["credit_note"],
         }
         if fb_id in by_id:
             entry["date_added"] = updated[by_id[fb_id]].get("date_added", added)
@@ -528,7 +504,7 @@ def json_bytes(value):
     return (json.dumps(value, ensure_ascii=False, indent=2) + "\n").encode("utf-8")
 
 
-def sync(root=ROOT, sources=None, flux_terms=DEFAULT_FLUX_TERMS, films_dir=DEFAULT_FREEBEAT_FILMS_DIR, sister_url=SISTER_PROMPTS_URL):
+def sync(root=ROOT, sources=None, flux_terms=DEFAULT_FLUX_TERMS, sister_url=SISTER_PROMPTS_URL):
     loaded, candidates = discover(x_search_sources(flux_terms) if sources is None else sources)
     if not loaded:
         print("No source loaded. No files changed.")
@@ -591,7 +567,7 @@ def sync(root=ROOT, sources=None, flux_terms=DEFAULT_FLUX_TERMS, films_dir=DEFAU
         return 1
 
     entries = existing + new_entries
-    entries, fb_ingested = ingest_freebeat_films(entries, root=root, films_dir=films_dir, added=added)
+    entries, fb_ingested = ingest_freebeat_films(entries, root=root, added=added)
     for entry in entries:
         if entry["id"] in excluded_ids:
             raise ValueError(f"Sister repo prompt id reused: {entry['id']}")
@@ -620,9 +596,8 @@ def sync(root=ROOT, sources=None, flux_terms=DEFAULT_FLUX_TERMS, films_dir=DEFAU
 def main():
     parser = argparse.ArgumentParser(description="Sync verified FLUX 3.1 Video prompts.")
     parser.add_argument("--terms", nargs="+", default=list(DEFAULT_FLUX_TERMS), help="Search terms required in verified FLUX 3.1 Video posts.")
-    parser.add_argument("--films-dir", default=str(DEFAULT_FREEBEAT_FILMS_DIR), help="Optional directory containing Freebeat films and scripts/tasks.json.")
     args = parser.parse_args()
-    return sync(flux_terms=tuple(args.terms), films_dir=Path(args.films_dir))
+    return sync(flux_terms=tuple(args.terms))
 
 
 if __name__ == "__main__":

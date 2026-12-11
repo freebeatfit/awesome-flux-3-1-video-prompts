@@ -183,11 +183,11 @@ Image 1 is the wooden fox traveler. Image 2 is the miniature cardboard-and-felt 
 <a id="fb-anime-chase"></a>
 ### Anime chase through a neon night market
 
-<a href="https://freebeat.ai/images/model-launch/flux-3-1-video/examples/anime-chase.mp4"><img src="../previews/fb-anime-chase.jpg" width="260" alt="Anime chase through a neon night market" title="Anime chase through a neon night market"></a>
+<a href="https://static.freebeat.ai/model-launch/flux-3-1-video/examples/anime-chase-1796985568181.mp4"><img src="../previews/fb-anime-chase.jpg" width="260" alt="Anime chase through a neon night market" title="Anime chase through a neon night market"></a>
 
-Freebeat · [Watch video](https://freebeat.ai/images/model-launch/flux-3-1-video/examples/anime-chase.mp4) · **[Try on Freebeat →](https://freebeat.ai/flux-3-1-ai-video-generator)**
+Freebeat · [Watch video](https://static.freebeat.ai/model-launch/flux-3-1-video/examples/anime-chase-1796985568181.mp4) · **[Try on Freebeat →](https://freebeat.ai/flux-3-1-ai-video-generator)**
 
-*Rendered with Flux 3 on Freebeat; FLUX 3.1 Video coming soon*
+*Rendered with FLUX 3.1 Video on Freebeat*
 
 <details>
 <summary>Prompt</summary>

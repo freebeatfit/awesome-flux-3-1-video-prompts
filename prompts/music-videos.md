@@ -219,11 +219,11 @@ A street musician plays a saxophone under a bridge at night as rain falls behind
 <a id="fb-dance-crew"></a>
 ### Dance crew performs in sync
 
-<a href="https://freebeat.ai/images/model-launch/flux-3-1-video/examples/dance-crew.mp4"><img src="../previews/fb-dance-crew.jpg" width="260" alt="Dance crew performs in sync" title="Dance crew performs in sync"></a>
+<a href="https://static.freebeat.ai/model-launch/flux-3-1-video/examples/dance-crew-1796985579353.mp4"><img src="../previews/fb-dance-crew.jpg" width="260" alt="Dance crew performs in sync" title="Dance crew performs in sync"></a>
 
-Freebeat · [Watch video](https://freebeat.ai/images/model-launch/flux-3-1-video/examples/dance-crew.mp4) · **[Try on Freebeat →](https://freebeat.ai/flux-3-1-ai-video-generator)**
+Freebeat · [Watch video](https://static.freebeat.ai/model-launch/flux-3-1-video/examples/dance-crew-1796985579353.mp4) · **[Try on Freebeat →](https://freebeat.ai/flux-3-1-ai-video-generator)**
 
-*Rendered with Flux 3 on Freebeat; FLUX 3.1 Video coming soon*
+*Rendered with FLUX 3.1 Video on Freebeat*
 
 <details>
 <summary>Prompt</summary>
@@ -237,11 +237,11 @@ Three dancers in matching black tracksuits with neon-green stripes perform a sha
 <a id="fb-music-performance"></a>
 ### A singer performs on a rooftop at blue hour
 
-<a href="https://freebeat.ai/images/model-launch/flux-3-1-video/examples/music-performance.mp4"><img src="../previews/fb-music-performance.jpg" width="260" alt="A singer performs on a rooftop at blue hour" title="A singer performs on a rooftop at blue hour"></a>
+<a href="https://static.freebeat.ai/model-launch/flux-3-1-video/examples/music-performance-1796985573817.mp4"><img src="../previews/fb-music-performance.jpg" width="260" alt="A singer performs on a rooftop at blue hour" title="A singer performs on a rooftop at blue hour"></a>
 
-Freebeat · [Watch video](https://freebeat.ai/images/model-launch/flux-3-1-video/examples/music-performance.mp4) · **[Try on Freebeat →](https://freebeat.ai/flux-3-1-ai-video-generator)**
+Freebeat · [Watch video](https://static.freebeat.ai/model-launch/flux-3-1-video/examples/music-performance-1796985573817.mp4) · **[Try on Freebeat →](https://freebeat.ai/flux-3-1-ai-video-generator)**
 
-*Rendered with Flux 3 on Freebeat; FLUX 3.1 Video coming soon*
+*Rendered with FLUX 3.1 Video on Freebeat*
 
 <details>
 <summary>Prompt</summary>

@@ -1,0 +1,52 @@
+{
+  "fb-product-hero": {
+    "title": "Headphones on a cyan-lit turntable",
+    "category": "ads-fashion",
+    "duration": 6,
+    "aspect_ratio": "16:9",
+    "prompt": "Studio product film: a matte white wireless headphone set rotates slowly on a black glass turntable while a thin ring of cyan light sweeps across the ear cups, revealing the brushed-aluminum hinge and the soft stitched cushion. The camera starts in a tight macro on the logo-free hinge and pulls back to a clean centered hero frame. Sound: a soft electronic pulse, a low whoosh as the light passes, and a gentle click when the turntable stops.",
+    "preview_source": "previews/fb-product-hero.jpg",
+    "video_url": "https://static.freebeat.ai/model-launch/flux-3-1-video/examples/product-hero-1796985562869.mp4",
+    "credit_note": "Rendered with FLUX 3.1 Video on Freebeat"
+  },
+  "fb-two-shot-dialogue": {
+    "title": "Driver and passenger talk in a rain-soaked taxi",
+    "category": "dialogue-comedy",
+    "duration": 8,
+    "aspect_ratio": "16:9",
+    "prompt": "Night, inside a parked vintage taxi in heavy rain, neon reflections running down the windows. The driver, a gray-haired man in a flat cap, glances at the young woman in the back seat through the rear-view mirror and asks, \"You sure this is the right address?\" She closes her notebook, looks out at the dark building and answers quietly, \"It is now.\" Slow push-in between the two front seats. Sound: rain drumming on the roof, wipers thumping, their two distinct voices matching their lips.",
+    "preview_source": "previews/fb-two-shot-dialogue.jpg",
+    "video_url": "https://freebeat.ai/images/model-launch/flux-3-1-video/examples/two-shot-dialogue.mp4",
+    "credit_note": "Rendered with Flux 3 on Freebeat; FLUX 3.1 Video coming soon"
+  },
+  "fb-music-performance": {
+    "title": "A singer performs on a rooftop at blue hour",
+    "category": "music-videos",
+    "duration": 6,
+    "aspect_ratio": "9:16",
+    "prompt": "Vertical music-video shot: a singer with silver braids and a long red coat stands on a rooftop at blue hour, city lights below, wind pulling at her coat. She sings one line straight to camera, \"We light the city up tonight,\" then turns as the chorus hits and a burst of confetti blows past her. Handheld orbit around her, ending low and wide against the skyline. Sound: a driving synth-pop beat, her clear lead vocal synced to her lips, wind across the microphone.",
+    "preview_source": "previews/fb-music-performance.jpg",
+    "video_url": "https://static.freebeat.ai/model-launch/flux-3-1-video/examples/music-performance-1796985573817.mp4",
+    "credit_note": "Rendered with FLUX 3.1 Video on Freebeat"
+  },
+  "fb-dance-crew": {
+    "title": "Dance crew performs in sync",
+    "category": "music-videos",
+    "duration": 6,
+    "aspect_ratio": "9:16",
+    "prompt": "Three dancers in matching black tracksuits with neon-green stripes perform a sharp synchronized routine in an empty underground parking garage under flickering fluorescent tubes. They hit every beat together: a hard chest pop, a quick step-slide to the left, an arm wave rolling down the line, then all three freeze in the same pose on the final snare. Low wide angle keeps their full bodies and sneakers in frame. Sound: a heavy trap beat with snapping snares and the squeak of sneakers echoing off concrete.",
+    "preview_source": "previews/fb-dance-crew.jpg",
+    "video_url": "https://static.freebeat.ai/model-launch/flux-3-1-video/examples/dance-crew-1796985579353.mp4",
+    "credit_note": "Rendered with FLUX 3.1 Video on Freebeat"
+  },
+  "fb-anime-chase": {
+    "title": "Anime chase through a neon night market",
+    "category": "animation",
+    "duration": 6,
+    "aspect_ratio": "21:9",
+    "prompt": "Hand-drawn anime action scene in a rain-soaked market street at night, paper lanterns swinging. A boy in a yellow raincoat sprints between food stalls clutching a glowing blue lantern while a small white fox runs at his heels; he vaults a stack of crates, lands in a puddle and keeps running as steam bursts from a noodle stall. Fast side-tracking shot with speed lines. Sound: rain hiss, splashing footsteps, stall bells jingling and a rising orchestral string run.",
+    "preview_source": "previews/fb-anime-chase.jpg",
+    "video_url": "https://static.freebeat.ai/model-launch/flux-3-1-video/examples/anime-chase-1796985568181.mp4",
+    "credit_note": "Rendered with FLUX 3.1 Video on Freebeat"
+  }
+}
